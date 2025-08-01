@@ -1,0 +1,488 @@
+[
+  {
+    "utterance_id": "Ses01F_impro01_F015",
+    "text": "That would - I would appreciate that.  Yeah.",
+    "start_time": 103.97,
+    "end_time": 106.71,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F015.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M000",
+    "text": "It's not fair.",
+    "start_time": 17.6,
+    "end_time": 20.6264,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M000.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F002",
+    "text": "I don't know.  I put in that. request too. They didn't...",
+    "start_time": 26.5659,
+    "end_time": 32.2895,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F002.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F010",
+    "text": "Who the hell has a birth certificate?",
+    "start_time": 66.42,
+    "end_time": 69.34,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F010.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M005",
+    "text": "I don't know how you can be okay with this?  I don't know why you're not-- you're fine with it.",
+    "start_time": 69.34,
+    "end_time": 74.29,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M005.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F003",
+    "text": "You did.",
+    "start_time": 19.29,
+    "end_time": 20.7875,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F003.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M004",
+    "text": "This form is a Z.X.four.",
+    "start_time": 28.395,
+    "end_time": 31.2117,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M004.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F009",
+    "text": "like you sign up because you need money and",
+    "start_time": 91.55,
+    "end_time": 95.88,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F009.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F018",
+    "text": "And your mother is close by.",
+    "start_time": 176.08,
+    "end_time": 179.13,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F018.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M000",
+    "text": "Do you have your forms?",
+    "start_time": 7.5712,
+    "end_time": 10.475,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M000.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F010",
+    "text": "things just aren't what they seem.",
+    "start_time": 97.94,
+    "end_time": 102.19,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F010.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F019",
+    "text": "I'll send you lots of letters.",
+    "start_time": 182.83,
+    "end_time": 185.8894,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F019.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F005",
+    "text": "I know.",
+    "start_time": 58.75,
+    "end_time": 61.31,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F005.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F004",
+    "text": "There's people that have given more though, you know?",
+    "start_time": 47.34,
+    "end_time": 53.11,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F004.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M012",
+    "text": "Don't you guys have access to computers over there.",
+    "start_time": 147.03,
+    "end_time": 151.7101,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M012.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F007",
+    "text": "How am I supposed to get an ID without an ID?  How does a person get an ID in the first place?",
+    "start_time": 46.58,
+    "end_time": 52.19,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F007.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F011",
+    "text": "Yes but my wallet was stolen, I don't have anything.  I don't have any credit cards, I don't have my ID.  Don't you have things on file here?",
+    "start_time": 72.45,
+    "end_time": 82.26,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F011.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F001",
+    "text": "Yeah.  I know.",
+    "start_time": 19.85,
+    "end_time": 22.78,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F001.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M005",
+    "text": "You can't--  This is not the line for Z.X.four.  If you're going to fill out the Z.X.four, you need to have a different form of ID.",
+    "start_time": 31.266,
+    "end_time": 39.3875,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M005.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F013",
+    "text": "You'll videotape everything, yeah?",
+    "start_time": 127.82,
+    "end_time": 133.9455,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F013.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F000",
+    "text": "Did you get the mail? So you saw my letter?",
+    "start_time": 7.2688,
+    "end_time": 16.6,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F000.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M008",
+    "text": "No.  I need another ID, a separate one.",
+    "start_time": 58.18,
+    "end_time": 62.59,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M008.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M011",
+    "text": "I don't understand why this is so complicated for people when they get here.  It's just a simple form.  I just need an ID.",
+    "start_time": 87.15,
+    "end_time": 94.39,
+    "emotion": "ang",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M011.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F000",
+    "text": "Excuse me.",
+    "start_time": 6.2901,
+    "end_time": 8.2357,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F000.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F020",
+    "text": "And I want lots and lots and lots of pictures.",
+    "start_time": 186.58,
+    "end_time": 191.11,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F020.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M009",
+    "text": "A birth certificate, a passport...a student ID; didn't you go to school?  Anything?",
+    "start_time": 65.51,
+    "end_time": 73.0,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M009.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M002",
+    "text": "Who told you to get in this line?",
+    "start_time": 16.8352,
+    "end_time": 19.7175,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M002.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M007",
+    "text": "This is a stupid war.",
+    "start_time": 103.27,
+    "end_time": 107.1,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M007.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F008",
+    "text": "Just, you know, kicking myself.",
+    "start_time": 87.2031,
+    "end_time": 91.09,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F008.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F016",
+    "text": "I have to find sitters.",
+    "start_time": 163.54,
+    "end_time": 165.73,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F016.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F006",
+    "text": "There's babies over there, though, that need mothers.",
+    "start_time": 64.255,
+    "end_time": 68.47,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F006.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M006",
+    "text": "I'm just trying to think of another way.  I'm just trying to...",
+    "start_time": 80.03,
+    "end_time": 86.99,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M006.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F001",
+    "text": "Yeah.",
+    "start_time": 10.01,
+    "end_time": 11.3925,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F001.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F011",
+    "text": "We're doing the right thing, though.",
+    "start_time": 107.68,
+    "end_time": 111.0153,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F011.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M003",
+    "text": "Okay. But I didn't tell you to get in this line if you are filling out this particular form.",
+    "start_time": 23.47,
+    "end_time": 28.03,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M003.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F014",
+    "text": "Clearly.  You know, do you have like a supervisor or something?",
+    "start_time": 97.89,
+    "end_time": 102.96,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F014.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F005",
+    "text": "Well what's the problem?  Let me change it.",
+    "start_time": 27.46,
+    "end_time": 31.49,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F005.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M002",
+    "text": "I don't know, it's just not fair.  I think you've already made your sacrifice.",
+    "start_time": 38.85,
+    "end_time": 45.09,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M002.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M007",
+    "text": "I don't know.  But I need an ID to pass this form along.  I can't just send it along without an ID.",
+    "start_time": 51.4,
+    "end_time": 57.64,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M007.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M010",
+    "text": "Yeah.  We keep it on file, but we need an ID to access that file.",
+    "start_time": 81.59,
+    "end_time": 86.03,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M010.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M011",
+    "text": "Yeah.",
+    "start_time": 133.88,
+    "end_time": 137.1,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M011.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F009",
+    "text": "Like what?  Like a birth certificate?",
+    "start_time": 61.87,
+    "end_time": 65.97,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F009.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M009",
+    "text": "I just don't see why it has to be you.",
+    "start_time": 114.1775,
+    "end_time": 117.85,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M009.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M001",
+    "text": "Let me see them.",
+    "start_time": 10.9266,
+    "end_time": 14.6649,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M001.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F012",
+    "text": "If not me then, who?",
+    "start_time": 117.83,
+    "end_time": 120.8605,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F012.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M014",
+    "text": "I can't raise a baby by myself.  How?",
+    "start_time": 164.885,
+    "end_time": 169.5,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M014.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F002",
+    "text": "Is there a problem?",
+    "start_time": 14.8872,
+    "end_time": 18.0175,
+    "emotion": "neu",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F002.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M008",
+    "text": "I know.",
+    "start_time": 110.5653,
+    "end_time": 113.2,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M008.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F015",
+    "text": "Last month--  Yeah.",
+    "start_time": 151.4221,
+    "end_time": 155.01,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F015.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_F007",
+    "text": "I'm not okay with it, but I don't-- it's not like I have a choice.  I don't see what crying about it is going to fix.",
+    "start_time": 72.39,
+    "end_time": 78.57,
+    "emotion": "xxx",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_F007.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M013",
+    "text": "I just don't know how I'm going to do it without you.",
+    "start_time": 157.98,
+    "end_time": 162.71,
+    "emotion": "sad",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M013.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro02_M003",
+    "text": "I just don't see how they can make you leave when you have a new baby - we have a new kid.",
+    "start_time": 52.71,
+    "end_time": 59.0534,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro02/Ses01F_impro02_M003.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro02.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_M013",
+    "text": "Yeah.  Do you want to see my supervisor?  Huh? Yeah.  Do you want to see my supervisor?  Fine.  I'll be right back.",
+    "start_time": 101.84,
+    "end_time": 107.87,
+    "emotion": "ang",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_M013.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  },
+  {
+    "utterance_id": "Ses01F_impro01_F013",
+    "text": "How long have you been working here?",
+    "start_time": 93.67,
+    "end_time": 97.0218,
+    "emotion": "fru",
+    "audio_path": "IEMOCAP_full_release/Session1/sentences/wav/Ses01F_impro01/Ses01F_impro01_F013.wav",
+    "video_path": "IEMOCAP_full_release/Session1/dialog/avi/DivX/Ses01F_impro01.avi"
+  }
+]
